@@ -5,7 +5,7 @@ import 'package:blabla/model/ride_pref/ride_pref.dart';
 
 class RidePreferenceRepositoryMock implements RidePreferenceRepository {
   @override
-  List<RidePreference> fetchRidePreference() {
-    return fakeRidePrefs;
+  Future<List<RidePreference>> fetchRidePreference() {
+    return fetchFakeRidePrefs();
   }
 }
